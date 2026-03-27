@@ -1,0 +1,182 @@
+What is Reactjs?
+-> library 
+-> meta (facebook) 2013
+-> facebokk software engineer->Jordan Walke
+
+JS Essentials
+->Basics -variable/loop/conditions
+->function-> normal, arrow function, anonymous function
+->arrays ->maps. filter, reduce, destructuring.
+->object 
+ES6+ feature -> const/let
+-anyschronous javascript : promises, fectch api, async await.
+
+day2 import export
+
+export-1) named export, 2) default export
+
+day3) making folder with vite
+
+jsx=> js+html
+
+component =UI ka ek chhota independent hissa.
+why component important
+-reusable hissa
+-clean code hota hai 
+-easy maintenance
+-team me kaam easy
+
+day5 -> prop-> Parent component se child component ko data bhejne ka tareeka 
+
+App(Parent)
+ |
+Card (Child)
+
+useState=> React ka memory hook
+
+const [value, setValue] = useState(initialValue);
+
+value-> current data
+setValue-> update function 
+initialValue-> starting point
+
+
+props           State
+Bahar se aata   Andar hota 
+Read only       changeable
+Parent ka data  component ka data
+
+day9
+hooks
+
+useState
+useEffect
+useContext
+useRef
+useMemo
+useCallback
+useReducer
+
+useSomething()
+is component ke andar kisi react feature ko use karna
+
+usePhone-> phone ki power lena
+userInternet-> internet ka fayda uthana
+useBrain-> Sochna
+
+useState-> React ki memory use karo
+useEffect-> React ka lifecycle use karo 
+useContext-React ka globar system use karo 
+
+use=react ke engine se connection
+
+useState -React ki memory ko use krna 
+const [students, setStudents] =useState([]);
+
+app examples : 
+instagram -> like, comments
+youtube - subscriber
+Amazon- car items
+zomato-> selected restaurant
+
+
+useEffect-->React ka time ko use karna
+Real life
+alarm clock
+
+useEffect(()=>{
+    console.log("Page loaded");
+}, []);
+
+app examples 
+page open- api call
+search box- result update
+live stock price
+online exam timer 
+
+useContext-> React ke network ko use karna
+Real Life -> 
+company ka whatsapp group - sabko ek hi information chahiye
+school ka notice board- sabko ek hi information chahiye
+const user=useContext(UserContext);
+
+app examples : 
+login user info
+dark/light mode
+language (english/hindi)
+currency(Rs.?$/£)
+
+useRef-> React ke haath ko use karna
+
+rea life->
+car ka steering wheel- car ko control krna
+TV ka remote- TV ko control krna
+inputRef.current.focus();
+app examples:
+auto focus input
+scroll to top
+video play/pause
+otp input
+
+useMemo-> React ke dimaag ko use karna
+real life->
+calculator ka dimaag- complex calculation ko yaad rakhna
+student ka dimaag- pichle sawal ka answer yaad rakhna
+
+const result= useMemo(()=>heavyCalc(),[]);
+app examples:
+sorting 10000 products
+filtering big data  
+chart calculation
+ai/ml dashbaord
+
+useCallback-> React ki memory ko respect karna
+real life->
+same notice roz roz print karne ki jagah ek lamination sheet laga di. 
+const handleClick=useCallback(()=>{
+    console.log("Button clicked");
+},[]);
+
+useCallback=> function ka permanent version
+app examples:
+same function ko multiple component me use karna
+child component ko unnecessary re-rendering se bachana
+buttons in large apps
+forms with many inputs
+performance optimization 
+
+useReducer-> React ka system mode 
+Real life 
+
+atm macihne
+-> balance check
+-> cash withdraw
+-> cash deposit
+
+dispatch({type:'withdraw', amount:1000})
+
+useReducer ->jab logic zyada ho jaaye, usestate fail ho jaata. 
+
+app examples 
+
+shopping cart
+banking app 
+multi-step form 
+authentication flow
+
+
+
+form handling ? 
+Form handling- user se input lena, react me store karna, aur submit karna 
+
+Real life 
+Admission form 
+Bank KYC 
+job application
+
+Two-Way Binding ?
+UI <-> State dono connected 
+-> user input change-> state update
+>state change- UI update
+
+
